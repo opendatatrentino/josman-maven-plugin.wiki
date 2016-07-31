@@ -4,7 +4,7 @@ This wiki is only for contributors to josman. For usage, see [the user docs temp
 
 
 
-#### Tips on displaying files on Github
+### Tips on displaying files on Github
 
 http://www.stat.ubc.ca/~jenny/STAT545A/topic13_make-browsing-GitHub-repo-more-rewarding.html
 
